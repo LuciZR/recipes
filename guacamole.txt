@@ -1,4 +1,13 @@
-Guacamole recipex
+
+Guacamole recipe
+
+Ingredients
+
+-avocado
+-onions
+-cilantro
+-salt
+-lime
 
 
 
